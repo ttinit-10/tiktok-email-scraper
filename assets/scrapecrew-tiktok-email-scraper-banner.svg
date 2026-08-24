@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="720" viewBox="0 0 1600 720" role="img" aria-labelledby="title desc">
+  <title id="title">ScrapeCrew TikTok Email Scraper</title>
+  <desc id="desc">We will build you a TikTok email scraper that extracts thousands of qualified leads each day.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1C111A"/>
+      <stop offset="1" stop-color="#080508"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#E11588"/>
+      <stop offset="1" stop-color="#F759B4"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="18" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#F759B4" stroke-opacity=".08"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="720" rx="28" fill="url(#bg)"/>
+  <rect width="1600" height="720" rx="28" fill="url(#grid)"/>
+  <circle cx="1400" cy="80" r="330" fill="#E11588" opacity=".09"/>
+  <circle cx="120" cy="690" r="300" fill="#7D2B71" opacity=".12"/>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="90" y="95" font-size="34" font-weight="900" fill="#FFFFFF">Scrape<tspan fill="#E11588">Crew</tspan></text>
+    <rect x="90" y="132" width="264" height="46" rx="23" fill="#E11588" fill-opacity=".13" stroke="#E11588" stroke-opacity=".6"/>
+    <circle cx="118" cy="155" r="7" fill="#F759B4" filter="url(#glow)"/>
+    <text x="138" y="163" font-size="18" font-weight="800" letter-spacing="2" fill="#FBDCEC">CUSTOM LEAD GENERATION</text>
+
+    <text x="90" y="270" font-size="61" font-weight="900" fill="#FFFFFF">We will build you a</text>
+    <text x="90" y="344" font-size="72" font-weight="900" fill="url(#accent)">TikTok email scraper</text>
+    <text x="90" y="420" font-size="52" font-weight="900" fill="#FFFFFF">that extracts thousands of</text>
+    <text x="90" y="486" font-size="52" font-weight="900" fill="#FFFFFF">qualified leads each day</text>
+
+    <text x="90" y="560" font-size="23" fill="#B7A6B1">Public profile discovery • business-email extraction • validation • deduplication • export</text>
+    <rect x="90" y="600" width="292" height="66" rx="33" fill="#E11588"/>
+    <text x="236" y="642" text-anchor="middle" font-size="23" font-weight="900" fill="#FFFFFF">scrapecrew.com</text>
+
+    <g transform="translate(1115 155)">
+      <rect x="0" y="0" width="360" height="430" rx="34" fill="#20141D" stroke="#6A3156" stroke-width="2"/>
+      <rect x="30" y="30" width="300" height="72" rx="16" fill="#2D1B28"/>
+      <circle cx="70" cy="66" r="22" fill="#8B4C94"/>
+      <rect x="108" y="50" width="112" height="12" rx="6" fill="#FFFFFF" opacity=".88"/>
+      <rect x="108" y="74" width="158" height="10" rx="5" fill="#B7A6B1" opacity=".58"/>
+      <g fill="#2D1B28" stroke="#543047">
+        <rect x="30" y="126" width="300" height="63" rx="14"/>
+        <rect x="30" y="207" width="300" height="63" rx="14"/>
+        <rect x="30" y="288" width="300" height="63" rx="14"/>
+      </g>
+      <g font-size="17" font-weight="800" fill="#FFFFFF">
+        <text x="54" y="155">business@example.com</text>
+        <text x="54" y="236">hello@agency.co</text>
+        <text x="54" y="317">partners@brand.io</text>
+      </g>
+      <g font-size="14" fill="#B7A6B1">
+        <text x="54" y="177">@creator • 125K followers</text>
+        <text x="54" y="258">@studio • 82K followers</text>
+        <text x="54" y="339">@brand • 214K followers</text>
+      </g>
+      <rect x="30" y="374" width="300" height="28" rx="14" fill="#E11588" opacity=".2"/>
+      <rect x="30" y="374" width="235" height="28" rx="14" fill="#E11588"/>
+      <text x="180" y="422" text-anchor="middle" font-size="16" font-weight="800" fill="#F759B4">CLEAN • QUALIFIED • EXPORT-READY</text>
+    </g>
+  </g>
+</svg>
